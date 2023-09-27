@@ -14,6 +14,9 @@ ConverDocs doesn't stop at giving you a general overview. It adapts to your need
 
 Behind the scenes, ConverDocs employs state-of-the-art technology, including Retrieval Augmented Generation (RAG) to extract precise knowledge from the documentation based on your search queries. This knowledge is then seamlessly integrated into conversations using the Azure OpenAI Service, powered by the GPT 3.5 Turbo model. Expect accurate answers with direct references to the documentation, enhancing your understanding and confidence.
 
+
+```mermaid
+
 graph TD;
     subgraph User
         A((User))
@@ -39,3 +42,5 @@ graph TD;
         H-->J
         I-->J
     end
+
+```
