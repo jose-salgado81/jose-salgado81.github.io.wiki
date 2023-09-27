@@ -16,29 +16,13 @@ Behind the scenes, ConverDocs employs state-of-the-art technology, including Ret
 
 
 ```mermaid
-graph TD;
-    subgraph User
-        A((User))
-        A-->B(Ask: "How do I do this?")
-        B-->C(Chatbot)
-    end
+flowchart TD
+    A[User] -->|Ask: "How do I do this?"| B[Chatbot]
+    B -->|Retrieve Knowledge| C[Azure OpenAI Service]
+    C -->|GPT 3.5 Turbo Model| D[Documentation]
+    D -->|ConverDocs| E[Troubleshooting]
+    D -->|ConverDocs| F[Advanced Features]
+    F -->|User Request| G[Interaction]
+    E -->|User Request| G
 
-    subgraph Documentation
-        D[Retrieve Knowledge]
-        C-->D
-        D-->E(Azure OpenAI Service)
-        E-->F(GPT 3.5 Turbo Model)
-    end
-
-    subgraph System
-        G(ConverDocs)
-        G-->H(Troubleshooting)
-        G-->I(Advanced Features)
-    end
-
-    subgraph Interaction
-        J(User Request)
-        H-->J
-        I-->J
-    end
 ```
