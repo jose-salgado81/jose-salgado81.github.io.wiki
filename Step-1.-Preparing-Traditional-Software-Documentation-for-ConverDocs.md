@@ -1,7 +1,5 @@
 # Preparing Traditional Software Documentation for ConverDocs
 
-**Introduction**
-
 To harness the power of ConverDocs and transform your traditional software documentation into a conversational format, certain steps need to be taken. This guide outlines the necessary actions to ensure that your existing documentation becomes a robust foundation for ConverDocs' conversational capabilities.
 
 ## Markdown Conversion
