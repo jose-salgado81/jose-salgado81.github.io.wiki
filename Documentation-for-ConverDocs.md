@@ -16,7 +16,6 @@ Behind the scenes, ConverDocs employs state-of-the-art technology, including Ret
 
 
 ```mermaid
-
 graph TD;
     subgraph User
         A((User))
@@ -27,12 +26,12 @@ graph TD;
     subgraph Documentation
         D[Retrieve Knowledge]
         C-->D
-        D-->E[Azure OpenAI Service]
+        D-->E(Azure OpenAI Service)
         E-->F(GPT 3.5 Turbo Model)
     end
 
     subgraph System
-        G{ConverDocs}
+        G(ConverDocs)
         G-->H(Troubleshooting)
         G-->I(Advanced Features)
     end
@@ -42,5 +41,4 @@ graph TD;
         H-->J
         I-->J
     end
-
 ```
