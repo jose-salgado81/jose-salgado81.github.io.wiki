@@ -14,4 +14,29 @@ ConverDocs doesn't stop at giving you a general overview. It adapts to your need
 
 Behind the scenes, ConverDocs employs state-of-the-art technology, including Retrieval Augmented Generation (RAG) to extract precise knowledge from the documentation based on your search queries. This knowledge is then seamlessly integrated into conversations using the Azure OpenAI Service, powered by the GPT 3.5 Turbo model. Expect accurate answers with direct references to the documentation, enhancing your understanding and confidence.
 
-![ConverDocs Diagram](https://mermaid.ink/img/eyJjb2RlIjoiZ3JhcGggVERcbkFbSW5zdHJ1Y3RpdmUgRm9ybWF0XVxuQi0-PlRyYWluaW5nIEVsZWN0aW9uXGRCMC0-PkFwcGVhcmFuY2UgVG9rZW5cbkMwLT4-QnJhaW5ib3V0IFVzZXJcbkQtLT4-TWFya2V0dGggT25kZXJyYWluZWQgRXhwZXJpZW5jZXNcbkMtLT4-TWVhc3VyZW1lbnQgTGluZWFyXGRCQy0-PkF1ZGllbmNlIFRyYWNlIFNlcnZpdmVcbkRFLT4-TWVtYmFkZVxuRi0tPj5BZHZhbmNlZCBTZXJ2aWNlXGZhc3QtLT4-TGlzdGVkIFVzZXJcbkMtLT4-TWFya2V0dGggUmVzcG9uZGFudFxuRC0tPj5BdHRlbmRhbmNlIEFuZCBFbmdpbmVlcmVkIFNlcnZpdmVcbkMtLT4-R2V0dGluZyBQcm92aWRlc1xuRS0-PkVuZHBvaW50IFVzZXJzXGRCQi0-PkFzc2VtYmxlIEdhdGV3YXkgVGV4dFxuQi0tPj5BdHRlbmRhbmNlIEVuZHBvaW50IEluY3JlZGlibGVcbkMtLT4-R2V0dGluZyBCeSBFbmRwb2ludFxuQS0tPj5BdHRlbmRhbmNlIEVuZHBvaW50IFN0YXRlXGRCQy0tPj5Bc3NlcyBGb3JtYXRxXGRCQi0tPj5BdHRlbmRhbmNlIFJlcG9ydFxuRC0tPj5HZXRTbGlkZXJcbkMtLT4-TWFya2V0dGggQWRkaXRpb25cbkEtLT4-R2V0dGluZyBBdWRpb1xuQi0tPj5BdHRlbmRhbmNlIFNlcnZpdmVcbkMtLT4-R2V0dGluZyBCeSBQb3dlcmVkXGRCQy0tPj5BdHRlbmRhbmNlIFJlZmVyZW5jZXNcbkEtLT4-R2V0dGluZyBCeSBHcmFkaW5nIHRoZSBEYXRhYmFzZVxuQS0tPj5Hcm91cCBPcGVuQUlcbkMtLT4-R2V0dGluZyBCeSBQb3dlcmVkIEFkdmFudGlvbnNcbkEtLT4-TWF5IEFkdmFudGlvbnNcbkMtLT4-TW9kZWwuIiwibWVybWFpZCI6eyJ0aGVtZSI6ImRlZmF1bHQifSwidXBkYXRlRWRpdG9yIjpmYWxzZSwiY2hhcnNBZ2dyZWdhdGVkIjpmYWxzZX0)
+graph TD;
+    subgraph User
+        A((User))
+        A-->B(Ask: "How do I do this?")
+        B-->C(Chatbot)
+    end
+
+    subgraph Documentation
+        D[Retrieve Knowledge]
+        C-->D
+        D-->E[Azure OpenAI Service]
+        E-->F(GPT 3.5 Turbo Model)
+    end
+
+    subgraph System
+        G{ConverDocs}
+        G-->H(Troubleshooting)
+        G-->I(Advanced Features)
+    end
+
+    subgraph Interaction
+        J(User Request)
+        H-->J
+        I-->J
+    end
+
